@@ -40,7 +40,11 @@ public class CalculateController {
     }
 
     @GetMapping("/division")
-    public ResponseEntity<String> division(@RequestParam double a, @RequestParam double b){
+    public ResponseEntity<String> division(@RequestParam double a, @RequestParam double b) {
+
+        if(b==0)
+            throw new ArithmeticException("Division by zero is not possible");
+
         double result= service.division(a,b);
 
         return ResponseEntity.status(200)

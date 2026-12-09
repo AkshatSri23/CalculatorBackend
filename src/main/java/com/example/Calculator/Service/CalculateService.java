@@ -18,7 +18,7 @@ public class CalculateService {
         return a*b;
     }
 
-    public double division(double a, double b){
+    public double division(double a, double b) {
         return a/b;
     }
 }
